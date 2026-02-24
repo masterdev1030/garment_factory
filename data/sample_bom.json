@@ -1,0 +1,64 @@
+[
+  {
+    "style_id": "ST-001",
+    "description": "Men's Basic Crew Neck T-Shirt",
+    "lines": [
+      {
+        "material_id": "FAB-001",
+        "material_type": "fabric",
+        "description": "30s combed cotton jersey, 160 GSM",
+        "consumption_per_pc": 1.45,
+        "uom": "yards",
+        "wastage_pct": 3.0
+      },
+      {
+        "material_id": "FAB-002",
+        "material_type": "fabric",
+        "description": "1x1 rib for neck band",
+        "consumption_per_pc": 0.08,
+        "uom": "yards",
+        "wastage_pct": 5.0
+      },
+      {
+        "material_id": "TRM-001",
+        "material_type": "trim",
+        "description": "Main label woven",
+        "consumption_per_pc": 1,
+        "uom": "pcs",
+        "wastage_pct": 2.0
+      },
+      {
+        "material_id": "TRM-002",
+        "material_type": "trim",
+        "description": "Care label printed",
+        "consumption_per_pc": 1,
+        "uom": "pcs",
+        "wastage_pct": 2.0
+      },
+      {
+        "material_id": "TRM-003",
+        "material_type": "trim",
+        "description": "Sewing thread 40/2 poly",
+        "consumption_per_pc": 120,
+        "uom": "meters",
+        "wastage_pct": 5.0
+      },
+      {
+        "material_id": "TRM-004",
+        "material_type": "trim",
+        "description": "Hang tag + string",
+        "consumption_per_pc": 1,
+        "uom": "set",
+        "wastage_pct": 2.0
+      },
+      {
+        "material_id": "TRM-005",
+        "material_type": "trim",
+        "description": "Polybag 12x16",
+        "consumption_per_pc": 1,
+        "uom": "pcs",
+        "wastage_pct": 1.0
+      }
+    ]
+  }
+]

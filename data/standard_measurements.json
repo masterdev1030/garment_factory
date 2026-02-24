@@ -1,0 +1,102 @@
+{
+  "mens_tshirt": {
+    "tolerance": 0.375,
+    "unit": "inches",
+    "sizes": {
+      "S": {
+        "chest_1in_below_armhole": 19.0,
+        "waist_relaxed": 18.5,
+        "hip": 19.0,
+        "across_shoulder": 17.0,
+        "sleeve_length": 8.0,
+        "cb_length": 28.0,
+        "armhole_straight": 8.5,
+        "neck_width": 7.0,
+        "front_length": 27.0
+      },
+      "M": {
+        "chest_1in_below_armhole": 20.5,
+        "waist_relaxed": 20.0,
+        "hip": 20.5,
+        "across_shoulder": 18.0,
+        "sleeve_length": 8.25,
+        "cb_length": 29.0,
+        "armhole_straight": 9.0,
+        "neck_width": 7.25,
+        "front_length": 28.0
+      },
+      "L": {
+        "chest_1in_below_armhole": 22.0,
+        "waist_relaxed": 21.5,
+        "hip": 22.0,
+        "across_shoulder": 19.0,
+        "sleeve_length": 8.5,
+        "cb_length": 30.0,
+        "armhole_straight": 9.5,
+        "neck_width": 7.5,
+        "front_length": 29.0
+      },
+      "XL": {
+        "chest_1in_below_armhole": 24.0,
+        "waist_relaxed": 23.5,
+        "hip": 24.0,
+        "across_shoulder": 20.5,
+        "sleeve_length": 8.75,
+        "cb_length": 31.0,
+        "armhole_straight": 10.0,
+        "neck_width": 7.75,
+        "front_length": 30.0
+      }
+    },
+    "grade_rule": {
+      "chest_1in_below_armhole": 1.5,
+      "waist_relaxed": 1.5,
+      "hip": 1.5,
+      "across_shoulder": 1.0,
+      "sleeve_length": 0.25,
+      "cb_length": 1.0,
+      "armhole_straight": 0.5,
+      "neck_width": 0.25,
+      "front_length": 1.0
+    }
+  },
+  "mens_trouser": {
+    "tolerance": 0.375,
+    "unit": "inches",
+    "sizes": {
+      "30": {
+        "waist_relaxed": 15.5,
+        "hip": 19.5,
+        "thigh_1in_below_crotch": 11.5,
+        "knee": 8.5,
+        "leg_opening": 7.5,
+        "inseam": 32.0,
+        "outseam": 42.0,
+        "front_rise": 10.5,
+        "back_rise": 15.0
+      },
+      "32": {
+        "waist_relaxed": 16.5,
+        "hip": 20.5,
+        "thigh_1in_below_crotch": 12.0,
+        "knee": 9.0,
+        "leg_opening": 7.75,
+        "inseam": 32.0,
+        "outseam": 42.5,
+        "front_rise": 11.0,
+        "back_rise": 15.5
+      },
+      "34": {
+        "waist_relaxed": 17.5,
+        "hip": 21.5,
+        "thigh_1in_below_crotch": 12.5,
+        "knee": 9.5,
+        "leg_opening": 8.0,
+        "inseam": 32.0,
+        "outseam": 43.0,
+        "front_rise": 11.5,
+        "back_rise": 16.0
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "categories": {
+    "critical": {
+      "description": "Defects that could harm the consumer or violate regulations. Zero tolerance.",
+      "examples": ["Sharp/exposed needle", "Wrong size label", "Detachable small parts on childrenswear"]
+    },
+    "major": {
+      "description": "Defects likely to result in product return. Affects function or appearance.",
+      "examples": ["Open seam", "Broken stitch at stress point", "Shade variation", "Stains"]
+    },
+    "minor": {
+      "description": "Defects that won't affect product sale or function significantly.",
+      "examples": ["Slight puckering", "Minor uneven hem", "Small loose thread"]
+    }
+  },
+  "codes": {
+    "BHS": {"desc": "Broken/Hole Stitch", "cat": "major", "area": "sewing"},
+    "SKP": {"desc": "Skip Stitch", "cat": "major", "area": "sewing"},
+    "UNV": {"desc": "Uneven Stitch", "cat": "minor", "area": "sewing"},
+    "OPN": {"desc": "Open Seam", "cat": "critical", "area": "sewing"},
+    "PRK": {"desc": "Puckering", "cat": "minor", "area": "sewing"},
+    "SHA": {"desc": "Shading", "cat": "major", "area": "fabric"},
+    "STN": {"desc": "Stain", "cat": "major", "area": "finishing"},
+    "OIL": {"desc": "Oil Mark", "cat": "major", "area": "finishing"},
+    "NSM": {"desc": "Needle Mark", "cat": "minor", "area": "sewing"},
+    "PLT": {"desc": "Pleat", "cat": "minor", "area": "sewing"},
+    "RWM": {"desc": "Raw Edge/Margin", "cat": "major", "area": "sewing"},
+    "MIS": {"desc": "Misaligned", "cat": "major", "area": "sewing"},
+    "SZD": {"desc": "Size Deviation", "cat": "critical", "area": "measurement"},
+    "CLR": {"desc": "Color Mismatch", "cat": "critical", "area": "fabric"},
+    "LBL": {"desc": "Wrong/Missing Label", "cat": "critical", "area": "packing"},
+    "BTN": {"desc": "Button Defect", "cat": "major", "area": "trim"},
+    "ZPR": {"desc": "Zipper Defect", "cat": "major", "area": "trim"},
+    "HEM": {"desc": "Uneven Hem", "cat": "minor", "area": "sewing"},
+    "PRS": {"desc": "Press Mark", "cat": "minor", "area": "finishing"},
+    "FBR": {"desc": "Fabric Defect", "cat": "major", "area": "fabric"}
+  }
+}

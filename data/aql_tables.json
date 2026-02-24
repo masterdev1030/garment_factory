@@ -1,0 +1,43 @@
+{
+  "description": "AQL reference - ANSI/ASQ Z1.4 simplified",
+  "inspection_levels": {
+    "S-1": "Special reduced",
+    "S-2": "Special tightened",
+    "I": "General Level I - reduced",
+    "II": "General Level II - normal",
+    "III": "General Level III - tightened"
+  },
+  "common_aql_levels": {
+    "0.065": "Very critical items",
+    "0.10": "Critical items",
+    "0.25": "Important items",
+    "0.40": "Important items",
+    "0.65": "Major defects typical",
+    "1.0": "Major defects standard",
+    "1.5": "Major defects relaxed",
+    "2.5": "Minor defects standard",
+    "4.0": "Minor defects relaxed",
+    "6.5": "Cosmetic defects"
+  },
+  "typical_garment_aql": {
+    "critical": "0 accept (zero tolerance)",
+    "major": "2.5",
+    "minor": "4.0"
+  },
+  "sample_size_codes": {
+    "2-8": "A",
+    "9-15": "B",
+    "16-25": "C",
+    "26-50": "D",
+    "51-90": "E",
+    "91-150": "F",
+    "151-280": "G",
+    "281-500": "H",
+    "501-1200": "J",
+    "1201-3200": "K",
+    "3201-10000": "L",
+    "10001-35000": "M",
+    "35001-150000": "N",
+    "150001-500000": "P"
+  }
+}
